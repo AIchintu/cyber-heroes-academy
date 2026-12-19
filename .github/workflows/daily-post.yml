@@ -1,0 +1,55 @@
+name: Daily Instagram post
+
+on:
+  schedule:
+    # 13:30 UTC = 7:00 PM India time (IST)
+    - cron: "30 13 * * *"
+  workflow_dispatch:
+    inputs:
+      day:
+        description: "Topic day number to post (leave empty to use today's date)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install system and Python packages
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libcairo2
+          pip install requests cairosvg pillow
+
+      - name: Build today's slide
+        env:
+          POST_DAY: ${{ github.event.inputs.day }}
+        run: python scripts/make_slide.py
+
+      - name: Commit slide so GitHub Pages serves it
+        run: |
+          git config user.name "cha-bot"
+          git config user.email "cha-bot@users.noreply.github.com"
+          git add posts/
+          git commit -m "Add daily slide" || echo "No new slide"
+          git push
+
+      - name: Wait for GitHub Pages to update
+        run: sleep 120
+
+      - name: Post to Instagram
+        env:
+          IG_ACCOUNT_ID: ${{ secrets.IG_ACCOUNT_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          POST_DAY: ${{ github.event.inputs.day }}
+          SITE_BASE: https://aichintu.github.io/cyber-heroes-academy
+        run: python scripts/post_daily.py
