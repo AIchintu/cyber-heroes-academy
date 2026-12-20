@@ -1,7 +1,7 @@
 day,post_date,topic,slide_title,point_1,point_2,point_3,hashtags
-2,2026-12-21,Linux basics,Why hackers love Linux,Most servers run on Linux,Commands are the fastest way to work,Start with ls cd and pwd,#Linux #CyberSecurity #EthicalHacking #ITStudents
-3,2026-12-22,OWASP Top 10,The 10 most common website risks,OWASP lists the top website security risks,Broken access control is at the top,Every fresher should know these,#OWASP #WebSecurity #EthicalHacking #BugBounty
-4,2026-12-23,Burp Suite,What is Burp Suite?,A tool that sits between your browser and a website,It shows every request the site receives,Used by testers in real projects,#BurpSuite #PenTesting #CyberSecurity #Tools
-5,2026-12-24,Vulnerability vs exploit,Vulnerability or exploit?,A vulnerability is a weakness,An exploit is the method used to take advantage of it,Testers report weaknesses so they can be fixed,#Vulnerability #CyberSecurity #Infosec #Learn
-6,2026-12-25,Secrets in code,Passwords hidden in code,Developers sometimes leave passwords in code,Tools like Gitleaks can find them,Always store secrets in a safe vault,#AppSec #DevSecOps #CyberSecurity #Coding
-7,2026-12-26,Bug bounty,How bug bounty works,Companies invite testers to find bugs,Valid bugs earn rewards,A clear report is the key skill,#BugBounty #EthicalHacking #CareerInCyberSecurity #Freshers
+2,2026-12-20,Linux basics,Why hackers love Linux,Most servers run on Linux,Commands are the fastest way to work,Start with ls cd and pwd,#Linux #CyberSecurity #EthicalHacking #ITStudents
+3,2026-12-21,OWASP Top 10,The 10 most common website risks,OWASP lists the top website security risks,Broken access control is at the top,Every fresher should know these,#OWASP #WebSecurity #EthicalHacking #BugBounty
+4,2026-12-22,Burp Suite,What is Burp Suite?,A tool that sits between your browser and a website,It shows every request the site receives,Used by testers in real projects,#BurpSuite #PenTesting #CyberSecurity #Tools
+5,2026-12-23,Vulnerability vs exploit,Vulnerability or exploit?,A vulnerability is a weakness,An exploit is the method used to take advantage of it,Testers report weaknesses so they can be fixed,#Vulnerability #CyberSecurity #Infosec #Learn
+6,2026-12-24,Secrets in code,Passwords hidden in code,Developers sometimes leave passwords in code,Tools like Gitleaks can find them,Always store secrets in a safe vault,#AppSec #DevSecOps #CyberSecurity #Coding
+7,2026-12-25,Bug bounty,How bug bounty works,Companies invite testers to find bugs,Valid bugs earn rewards,A clear report is the key skill,#BugBounty #EthicalHacking #CareerInCyberSecurity #Freshers

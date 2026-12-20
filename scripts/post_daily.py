@@ -139,8 +139,10 @@ def publish(row, image_url, caption, account_id, token):
 def main():
     row = pick_row()
     if not row:
-        print("No topic scheduled for today. Nothing to post.")
-        return 0
+        today = dt.datetime.now(IST).date().isoformat()
+        print(f"ERROR: No topic scheduled for {today}. Nothing was published.",
+              file=sys.stderr)
+        return 1
 
     jpg = build_slide(row)
     image_url = f"{SITE_BASE}/posts/{jpg.name}"

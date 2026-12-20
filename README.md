@@ -61,6 +61,7 @@ The Instagram access token expires after about 60 days. Generate a new long-live
 
 ## Troubleshooting
 
+- **No Instagram post was published:** check that `topics.csv` contains a row for today's date. The workflow now fails rather than reporting success when no topic is scheduled.
 - **Post fails with an image error:** check that the Pages site is live and that `https://aichintu.github.io/cyber-heroes-academy/posts/` opens the slide.
 - **Commit step fails:** check that workflow permissions are set to read and write.
 - **Authentication error:** the token has expired or lacks the `instagram_content_publish` permission. Renew it.
