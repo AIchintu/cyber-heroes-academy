@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14286B"/><stop offset="1" stop-color="#050B1F"/></linearGradient></defs>
+<rect width="1080" height="1350" fill="url(#g)"/>
+<rect width="1080" height="14" fill="#FFD21F"/>
+<text x="80" y="110" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="40" fill="#FFFFFF">Cyber Heroes <tspan fill="#FFD21F">Academy</tspan></text>
+<rect x="80" y="160" rx="20" width="280" height="54" fill="#FFD21F"/>
+<text x="100" y="198" font-family="Arial, sans-serif" font-weight="800" font-size="30" fill="#07102B">LINUX BASICS</text>
+<text x="80" y="330" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="88" fill="#FFFFFF">Why hackers</text><text x="80" y="434" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="88" fill="#FFFFFF">love Linux</text>
+<rect x="80" y="898" width="920" height="4" fill="#4DA3FF"/>
+<circle cx="112" cy="584" r="12" fill="#22C55E"/><text x="150" y="598" font-family="Arial, sans-serif" font-weight="700" font-size="38" fill="#DCE7FF">Most servers run on Linux</text><circle cx="112" cy="664" r="12" fill="#22C55E"/><text x="150" y="678" font-family="Arial, sans-serif" font-weight="700" font-size="38" fill="#DCE7FF">Commands are the fastest way</text><text x="150" y="728" font-family="Arial, sans-serif" font-weight="700" font-size="38" fill="#DCE7FF">to work</text><circle cx="112" cy="794" r="12" fill="#22C55E"/><text x="150" y="808" font-family="Arial, sans-serif" font-weight="700" font-size="38" fill="#DCE7FF">Start with ls cd and pwd</text>
+<rect x="80" y="1150" width="920" height="110" rx="20" fill="#FFD21F"/>
+<text x="540" y="1198" text-anchor="middle" font-family="Arial, sans-serif" font-weight="800" font-size="38" fill="#07102B">Learn in 45 days · Telugu + English</text>
+<text x="540" y="1240" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="30" fill="#07102B">Free demo classes · Link in bio</text>
+</svg>
