@@ -57,6 +57,26 @@ def wrap(text, width):
     return lines
 
 
+def raise_for_graph_error(response, operation):
+    try:
+        response.raise_for_status()
+    except requests.HTTPError as exc:
+        try:
+            payload = response.json()
+        except ValueError:
+            payload = {}
+        error = payload.get("error", {}) if isinstance(payload, dict) else {}
+        fields = ("message", "type", "code", "error_subcode",
+                  "error_user_title", "error_user_msg", "fbtrace_id")
+        details = ({key: error[key] for key in fields if key in error}
+                   if isinstance(error, dict) else {})
+        if details:
+            raise RuntimeError(
+                f"Instagram {operation} failed ({response.status_code}): {details}"
+            ) from exc
+        raise
+
+
 def build_slide(row):
     """Create posts/dayN.svg and posts/dayN.jpg from the topic row."""
     import cairosvg
@@ -114,14 +134,14 @@ def publish(row, image_url, caption, account_id, token):
     r = requests.post(f"{GRAPH}/{account_id}/media",
                       data={"image_url": image_url, "caption": caption, "access_token": token},
                       timeout=60)
-    r.raise_for_status()
+    raise_for_graph_error(r, "media creation")
     creation_id = r.json()["id"]
 
     # Step 2: wait until Instagram has fetched the image.
     for _ in range(20):
         s = requests.get(f"{GRAPH}/{creation_id}",
                          params={"fields": "status_code", "access_token": token}, timeout=30)
-        s.raise_for_status()
+        raise_for_graph_error(s, "media status check")
         status = s.json().get("status_code")
         if status == "FINISHED":
             break
@@ -132,7 +152,7 @@ def publish(row, image_url, caption, account_id, token):
     # Step 3: publish.
     p = requests.post(f"{GRAPH}/{account_id}/media_publish",
                       data={"creation_id": creation_id, "access_token": token}, timeout=60)
-    p.raise_for_status()
+    raise_for_graph_error(p, "media publishing")
     return p.json()
 
 
