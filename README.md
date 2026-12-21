@@ -17,7 +17,8 @@ Live site: https://aichintu.github.io/cyber-heroes-academy/
 | `scripts/make_slide.py` | Builds the day's 1080×1350 slide into `posts/` |
 | `scripts/post_daily.py` | Publishes the slide to Instagram through the Graph API |
 | `scripts/make_marketing_carousel.py` | Generates a six-slide cybersecurity career roadmap carousel |
-| `.github/workflows/daily-post.yml` | Runs both scripts every day at 7:00 PM IST |
+| `scripts/post_carousel.py` | Publishes the prepared carousel through the Graph API |
+| `.github/workflows/daily-post.yml` | Runs the daily post at 7:00 PM IST and supports manual campaign runs |
 | `posts/` | Generated slides (JPEG), served by GitHub Pages; includes the career-roadmap carousel |
 
 ## How the daily post works
@@ -29,6 +30,7 @@ Live site: https://aichintu.github.io/cyber-heroes-academy/
 
 To test a specific day, open **Actions > Daily Instagram post > Run workflow** and enter the day number.
 The six-slide career-roadmap carousel is in `posts/cyber-career-roadmap/`; upload `slide-01.jpg` through `slide-06.jpg` in order and use `caption.txt`.
+To publish it with the configured Instagram Graph API credentials, run the workflow manually and select `career-roadmap` as the campaign.
 
 ## Setup
 

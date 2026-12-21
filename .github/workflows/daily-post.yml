@@ -10,6 +10,14 @@ on:
         description: "Topic day number to post (leave empty to use today's date)"
         required: false
         default: ""
+      campaign:
+        description: "Optional campaign carousel to publish instead of today's topic"
+        required: false
+        type: choice
+        options:
+          - daily
+          - career-roadmap
+        default: daily
 
 permissions:
   contents: write
@@ -31,11 +39,13 @@ jobs:
           pip install requests cairosvg pillow
 
       - name: Build today's slide
+        if: ${{ github.event_name != 'workflow_dispatch' || inputs.campaign != 'career-roadmap' }}
         env:
           POST_DAY: ${{ github.event.inputs.day }}
         run: python scripts/make_slide.py
 
       - name: Commit slide so GitHub Pages serves it
+        if: ${{ github.event_name != 'workflow_dispatch' || inputs.campaign != 'career-roadmap' }}
         run: |
           git config user.name "cha-bot"
           git config user.email "cha-bot@users.noreply.github.com"
@@ -46,7 +56,16 @@ jobs:
       - name: Wait for GitHub Pages to update
         run: sleep 120
 
-      - name: Post to Instagram
+      - name: Post career-roadmap carousel to Instagram
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.campaign == 'career-roadmap' }}
+        env:
+          IG_ACCOUNT_ID: ${{ secrets.IG_ACCOUNT_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          SITE_BASE: https://aichintu.github.io/cyber-heroes-academy
+        run: python scripts/post_carousel.py
+
+      - name: Post daily Instagram image
+        if: ${{ github.event_name != 'workflow_dispatch' || inputs.campaign != 'career-roadmap' }}
         env:
           IG_ACCOUNT_ID: ${{ secrets.IG_ACCOUNT_ID }}
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
