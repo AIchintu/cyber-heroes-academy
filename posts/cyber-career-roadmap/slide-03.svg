@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0D1D50"/><stop offset="1" stop-color="#07102B"/></linearGradient>
+  <pattern id="grid" width="52" height="52" patternUnits="userSpaceOnUse"><path d="M52 0H0V52" fill="none" stroke="#91B4FF" stroke-opacity=".08" stroke-width="1"/></pattern>
+  <radialGradient id="glow"><stop stop-color="#2356B8" stop-opacity=".58"/><stop offset="1" stop-color="#2356B8" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1080" height="1350" fill="url(#bg)"/>
+<rect width="1080" height="1350" fill="url(#grid)"/>
+<circle cx="1020" cy="210" r="330" fill="url(#glow)"/>
+<rect width="1080" height="14" fill="#FFD21F"/>
+<path d="M68 76l25-10 25 10v22c0 19-12 33-25 39-13-6-25-20-25-39z" fill="#FFD21F"/>
+<path d="M82 97l8 8 15-18" fill="none" stroke="#07102B" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="138" y="98" font-family="Arial, sans-serif" font-size="25" font-weight="800" fill="#F7F9FF">CYBER HEROES ACADEMY</text>
+<rect x="738" y="58" width="274" height="48" rx="24" fill="#162858" stroke="#405B9A"/>
+<text x="763" y="89" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#B9C8EA">ETHICAL PRACTICE</text>
+
+<text x="68" y="286" font-family="Arial, sans-serif" font-size="78" font-weight="900" fill="#F7F9FF">Practice safely.</text><text x="68" y="376" font-family="Arial, sans-serif" font-size="78" font-weight="900" fill="#F7F9FF">Learn the method.</text>
+<text x="68" y="470" font-family="Arial, sans-serif" font-size="29" font-weight="600" fill="#B9C8EA">Ethical security means permission first.</text>
+
+<rect x="68" y="548" width="920" height="164" rx="24" fill="#111D45" stroke="#26396F" stroke-width="2"/>
+<rect x="92" y="576" width="56" height="56" rx="18" fill="#FFD21F"/>
+<text x="108" y="615" font-family="Arial, sans-serif" font-size="25" font-weight="900" fill="#07102B">01</text>
+<text x="176" y="606" font-family="Arial, sans-serif" font-size="31" font-weight="800" fill="#F7F9FF">Understand common web risks</text>
+<text x="176" y="652" font-family="Arial, sans-serif" font-size="24" font-weight="500" fill="#B9C8EA">Explore the OWASP Top 10 in a learning context.</text><text x="176" y="684" font-family="Arial, sans-serif" font-size="24" font-weight="500" fill="#B9C8EA">Focus on why issues happen and how to fix them.</text>
+
+
+<rect x="68" y="742" width="920" height="164" rx="24" fill="#111D45" stroke="#26396F" stroke-width="2"/>
+<rect x="92" y="770" width="56" height="56" rx="18" fill="#4DA3FF"/>
+<text x="108" y="809" font-family="Arial, sans-serif" font-size="25" font-weight="900" fill="#07102B">02</text>
+<text x="176" y="800" font-family="Arial, sans-serif" font-size="31" font-weight="800" fill="#F7F9FF">Use the tester&#x27;s workflow</text>
+<text x="176" y="846" font-family="Arial, sans-serif" font-size="24" font-weight="500" fill="#B9C8EA">Learn Burp Suite and ZAP for web app testing.</text><text x="176" y="878" font-family="Arial, sans-serif" font-size="24" font-weight="500" fill="#B9C8EA">Verify findings; separate real issues from noise.</text>
+
+
+<rect x="68" y="936" width="920" height="164" rx="24" fill="#111D45" stroke="#26396F" stroke-width="2"/>
+<rect x="92" y="964" width="56" height="56" rx="18" fill="#25D366"/>
+<text x="108" y="1003" font-family="Arial, sans-serif" font-size="25" font-weight="900" fill="#07102B">03</text>
+<text x="176" y="994" font-family="Arial, sans-serif" font-size="31" font-weight="800" fill="#F7F9FF">Build practical confidence</text>
+<text x="176" y="1040" font-family="Arial, sans-serif" font-size="24" font-weight="500" fill="#B9C8EA">Practice in approved labs and test environments.</text><text x="176" y="1072" font-family="Arial, sans-serif" font-size="24" font-weight="500" fill="#B9C8EA">Only test real systems when you have permission.</text>
+
+
+<path d="M68 1252H1012" stroke="#344A83" stroke-width="2"/>
+<text x="68" y="1296" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#B9C8EA">45-DAY CYBERSECURITY ROADMAP</text>
+<text x="914" y="1296" font-family="Arial, sans-serif" font-size="20" font-weight="800" fill="#FFD21F">03 / 06</text>
+<rect x="68" y="1318" width="944" height="6" rx="3" fill="#20315F"/>
+<rect x="68" y="1318" width="472" height="6" rx="3" fill="#FFD21F"/>
+</svg>
